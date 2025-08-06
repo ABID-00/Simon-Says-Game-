@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+    align-content: center;
+    background-color: cadetblue;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+    border-radius: 10px;
+    display: block;
+    margin: 10px;
+
+}
+
+#container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.green{
+    background-color:green;
+}
+
+.blue{
+    background-color:rgb(43, 43, 142);
+}
+
+.orange{
+    background-color:orange;
+}
+
+.red{
+    background-color:red;
+}
+
+.flash{
+    background-color:white;
+}
